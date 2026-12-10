@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+    <!-- SEO & Meta Tags -->
+    <title>Terms of Use - Screenshot Flow</title>
+    <meta name="description" content="Official Terms of Use for Screenshot Flow by Madhusudan Payra. Covers MediaProjection screen capture responsibilities, floating overlay usage, local storage, zero-internet guarantees, and dispute resolution.">
+    <meta name="theme-color" content="#030712">
+    <meta property="og:title" content="Terms of Use - Screenshot Flow">
+    <meta property="og:description" content="Legal terms and conditions governing access to and usage of Screenshot Flow by Madhusudan Payra.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="icon.png">
+
+    <!-- Browser Tab Icon -->
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="apple-touch-icon" href="icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            400: '#34d399',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #030712;
+            overflow-x: clip;
+        }
+        .glass-panel {
+            background: rgba(17, 24, 39, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.35);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(16, 185, 129, 0.35);
+            background: rgba(30, 41, 59, 0.65);
+            box-shadow: 0 12px 30px -10px rgba(16, 185, 129, 0.15);
+        }
+        .glow-bg {
+            position: fixed;
+            width: 100vw;
+            height: 100vh;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: -1;
+            background:
+                radial-gradient(circle at 15% 15%, rgba(16, 185, 129, 0.12) 0%, transparent 40%),
+                radial-gradient(circle at 85% 75%, rgba(6, 182, 212, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, rgba(3, 7, 18, 1) 0%, rgba(3, 7, 18, 1) 100%);
+        }
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #030712; }
+        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #10b981; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .policy-section { scroll-margin-top: 130px; }
+        @media (min-width: 640px) { .policy-section { scroll-margin-top: 145px; } }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen selection:bg-emerald-500 selection:text-white relative antialiased">
+
+    <!-- Reading Progress Bar -->
+    <div class="fixed top-0 left-0 w-full h-1 z-[60] bg-slate-900" aria-hidden="true">
+        <div id="progressBar" class="h-full bg-gradient-to-r from-emerald-400 via-teal-500 to-cyan-500 w-0 transition-all duration-150 ease-out"></div>
+    </div>
+
+    <div class="glow-bg" aria-hidden="true"></div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 w-full bg-[#030712]/95 backdrop-blur-xl border-b border-slate-800 shadow-lg shadow-black/40">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 sm:py-3.5 flex items-center justify-between w-full">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl overflow-hidden shadow-md shadow-emerald-500/20 shrink-0 border border-white/15 bg-slate-900 flex items-center justify-center">
+                    <img src="icon.png" alt="Screenshot Flow App Icon" class="w-full h-full object-cover" onerror="this.onerror=null; this.parentNode.innerHTML='📸';">
+                </div>
+                <span class="text-[14px] sm:text-[16px] font-bold text-slate-100 truncate tracking-tight">Screenshot Flow</span>
+            </div>
+            <a href="privacy-policy.html" class="text-xs sm:text-sm font-medium text-slate-400 hover:text-emerald-400 transition-colors">Privacy Policy &rarr;</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 sm:pb-16 relative pt-8 sm:pt-12">
+
+        <!-- Hero Header -->
+        <div class="text-center mb-8 sm:mb-12">
+            <div class="inline-block p-1 rounded-2xl bg-gradient-to-b from-emerald-500/30 to-cyan-500/30 border border-white/10 shadow-xl shadow-emerald-500/10 mb-4">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl object-cover shadow-inner flex items-center justify-center bg-slate-900 text-3xl">📸</div>
+            </div>
+            <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-200 to-emerald-400 bg-clip-text text-transparent mb-3 leading-tight">
+                Terms of Use
+            </h1>
+            <p class="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto mb-2">
+                Legal terms and operational conditions governing the use of <strong>Screenshot Flow&trade;</strong> (Package: <code>com.m.payra.screenshot.guide.app</code>).
+            </p>
+            <p class="text-slate-500 text-xs sm:text-sm max-w-xl mx-auto mb-6">
+                <strong class="text-slate-400">Effective Date:</strong> December 2026 &bull; Version 1.0
+            </p>
+            <div class="flex justify-center">
+                <a href="https://play.google.com/store/apps/details?id=com.m.payra.screenshot.guide.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-4 sm:px-5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 hover:border-emerald-500/50 text-slate-200 text-xs sm:text-sm font-semibold transition-all hover:bg-slate-800 shadow-md transform hover:-translate-y-0.5" aria-label="Get the app on Google Play">
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-400 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L18.81,13.12C19.86,12.55 19.86,11.45 18.81,10.88L16.81,8.88L14.81,10.88L14.81,13.12L16.81,15.12M13.69,12L15.39,8.81L13.69,12M13.69,12L15.39,15.19L3.84,21.85L13.69,12Z"/></svg>
+                    <span>Get it on Google Play</span>
+                    <svg class="w-3 h-3 sm:w-3.5 sm:h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- TL;DR Highlights -->
+        <section id="highlights" class="glass-panel p-5 sm:p-7 rounded-2xl sm:rounded-3xl border border-emerald-500/30 mb-8 sm:mb-10 shadow-xl relative overflow-hidden">
+            <div class="flex items-center gap-2.5 mb-4">
+                <span class="text-xl sm:text-2xl text-emerald-400" aria-hidden="true">📸</span>
+                <h2 class="text-base sm:text-xl font-bold text-slate-100">Core Principles at a Glance (TL;DR)</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs sm:text-sm text-slate-300">
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-900/60 border border-slate-800">
+                    <span class="text-emerald-400 font-bold text-sm">&#10022;</span>
+                    <p><strong class="text-slate-100">Zero-Internet Architecture:</strong> Complete absence of <code>android.permission.INTERNET</code>. Screenshots never leave your device.</p>
+                </div>
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-900/60 border border-slate-800">
+                    <span class="text-emerald-400 font-bold text-sm">&#10022;</span>
+                    <p><strong class="text-slate-100">User-Controlled Capture:</strong> Screen capture runs only when you explicitly grant MediaProjection permission and trigger a capture.</p>
+                </div>
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-900/60 border border-slate-800">
+                    <span class="text-emerald-400 font-bold text-sm">&#10022;</span>
+                    <p><strong class="text-slate-100">Local Custody:</strong> You are solely responsible for the screenshots you capture, store, and share with other apps.</p>
+                </div>
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-900/60 border border-slate-800">
+                    <span class="text-emerald-400 font-bold text-sm">&#10022;</span>
+                    <p><strong class="text-slate-100">Provided "AS IS":</strong> Zero legal liability for device hardware issues, OS restrictions, or accidentally deleted local files.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECONDARY STICKY NAV -->
+        <nav class="sticky top-[52px] sm:top-[64px] z-40 mb-8 sm:mb-10 py-2 sm:py-3 bg-[#030712]/95 backdrop-blur-xl border-b border-t border-slate-800/50 mx-[-16px] px-[16px] sm:mx-0 sm:px-4 sm:rounded-2xl shadow-lg shadow-black/30">
+            <div class="flex overflow-x-auto hide-scrollbar gap-2 sm:gap-2.5 w-full justify-start items-center">
+                <a href="#acceptance"     class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-slate-800/60 border border-slate-600/50 text-xs sm:text-sm font-medium text-slate-300 hover:bg-emerald-500/20 hover:text-emerald-300 hover:border-emerald-500/40 transition-all">Acceptance</a>
+                <a href="#license"        class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-slate-800/60 border border-slate-600/50 text-xs sm:text-sm font-medium text-slate-300 hover:bg-emerald-500/20 hover:text-emerald-300 hover:border-emerald-500/40 transition-all">App License</a>
+                <a href="#screen-capture" class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-slate-800/60 border border-slate-600/50 text-xs sm:text-sm font-medium text-slate-300 hover:bg-emerald-500/20 hover:text-emerald-300 hover:border-emerald-500/40 transition-all">Screen Capture</a>
+                <a href="#overlay"        class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-slate-800/60 border border-slate-600/50 text-xs sm:text-sm font-medium text-slate-300 hover:bg-emerald-500/20 hover:text-emerald-300 hover:border-emerald-500/40 transition-all">Floating Overlay</a>
+                <a href="#local-storage"  class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-slate-800/60 border border-slate-600/50 text-xs sm:text-sm font-medium text-slate-300 hover:bg-emerald-500/20 hover:text-emerald-300 hover:border-emerald-500/40 transition-all">Local Storage</a>
+                <a href="#liability"      class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-slate-800/60 border border-slate-600/50 text-xs sm:text-sm font-medium text-slate-300 hover:bg-emerald-500/20 hover:text-emerald-300 hover:border-emerald-500/40 transition-all">Disclaimer</a>
+                <a href="#disputes"       class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-slate-800/60 border border-slate-600/50 text-xs sm:text-sm font-medium text-slate-300 hover:bg-emerald-500/20 hover:text-emerald-300 hover:border-emerald-500/40 transition-all">Jurisdiction</a>
+                <a href="#contact"        class="whitespace-nowrap px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-xs sm:text-sm font-semibold text-emerald-300 hover:bg-emerald-500/30 transition-all">Contact</a>
+            </div>
+        </nav>
+
+        <!-- Main Document Body -->
+        <main class="space-y-6 sm:space-y-8">
+
+            <!-- Section 1: Acceptance of Terms -->
+            <section id="acceptance" class="policy-section glass-panel rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 sm:w-1.5 h-full bg-gradient-to-b from-emerald-500 to-teal-500"></div>
+                <h2 class="text-lg sm:text-2xl font-bold text-slate-100 mb-3 sm:mb-4 flex items-center gap-2.5">
+                    <span class="text-emerald-400 text-xs sm:text-sm font-extrabold uppercase tracking-widest bg-emerald-500/10 px-2 py-0.5 sm:py-1 rounded-md border border-emerald-500/20">01</span>
+                    Acceptance of Terms
+                </h2>
+                <div class="space-y-3 sm:space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
+                    <p>By downloading, installing, or using <strong>Screenshot Flow</strong> (the "App" or "Software"), you agree to be bound by these Terms of Use ("Terms"). If you do not agree with any part of these Terms, please uninstall the App immediately.</p>
+                    <p>These Terms constitute an agreement between you ("User") and <strong class="text-slate-100">Madhusudan Payra</strong> ("Developer", "we", or "us"), the creator of Screenshot Flow&trade;.</p>
+                </div>
+            </section>
+
+            <!-- Section 2: License Grant -->
+            <section id="license" class="policy-section glass-panel rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 sm:w-1.5 h-full bg-gradient-to-b from-emerald-500 to-teal-500"></div>
+                <h2 class="text-lg sm:text-2xl font-bold text-slate-100 mb-3 sm:mb-4 flex items-center gap-2.5">
+                    <span class="text-emerald-400 text-xs sm:text-sm font-extrabold uppercase tracking-widest bg-emerald-500/10 px-2 py-0.5 sm:py-1 rounded-md border border-emerald-500/20">02</span>
+                    App License &amp; Acceptable Use
+                </h2>
+                <div class="space-y-3 sm:space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
+                    <p>The Developer grants you a personal, worldwide, revocable, non-exclusive, non-transferable license to use Screenshot Flow on your personal Android devices.</p>
+                    <p class="text-xs sm:text-sm">You agree to use the App only for lawful purposes and not to capture, distribute, or misuse content in violation of any applicable laws, privacy rights, or third-party intellectual property rights.</p>
+                </div>
+            </section>
+
+            <!-- Section 3: Screen Capture & MediaProjection -->
+            <section id="screen-capture" class="policy-section glass-panel rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 sm:w-1.5 h-full bg-gradient-to-b from-emerald-500 to-teal-500"></div>
+                <h2 class="text-lg sm:text-2xl font-bold text-slate-100 mb-3 sm:mb-4 flex items-center gap-2.5">
+                    <span class="text-emerald-400 text-xs sm:text-sm font-extrabold uppercase tracking-widest bg-emerald-500/10 px-2 py-0.5 sm:py-1 rounded-md border border-emerald-500/20">03</span>
+                    Screen Capture &amp; MediaProjection
+                </h2>
+                <div class="space-y-3 sm:space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
+                    <p>Screenshot Flow uses Android's <code>MediaProjection</code> API to capture your screen only when you explicitly grant permission and initiate a capture.</p>
+                    <ul class="space-y-2 list-none pl-0 text-xs sm:text-sm">
+                        <li class="relative pl-5 before:absolute before:left-0 before:text-emerald-400 before:content-['&#10022;']"><strong>OS Security Boundaries:</strong> Certain protected apps (such as banking or DRM-protected video apps) may block screen capture at the Android OS level using <code>FLAG_SECURE</code>. Screenshot Flow respects these system restrictions.</li>
+                        <li class="relative pl-5 before:absolute before:left-0 before:text-emerald-400 before:content-['&#10022;']"><strong>User Responsibility:</strong> You are solely responsible for what you choose to capture and share.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Section 4: Floating Overlay -->
+            <section id="overlay" class="policy-section glass-panel rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 sm:w-1.5 h-full bg-gradient-to-b from-emerald-500 to-teal-500"></div>
+                <h2 class="text-lg sm:text-2xl font-bold text-slate-100 mb-3 sm:mb-4 flex items-center gap-2.5">
+                    <span class="text-emerald-400 text-xs sm:text-sm font-extrabold uppercase tracking-widest bg-emerald-500/10 px-2 py-0.5 sm:py-1 rounded-md border border-emerald-500/20">04</span>
+                    Floating Overlay Controls
+                </h2>
+                <div class="space-y-3 sm:space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
+                    <p>The optional floating overlay (<code>SYSTEM_ALERT_WINDOW</code>) provides quick-access capture and guide controls over other apps.</p>
+                    <p class="text-xs sm:text-sm">You are responsible for positioning the overlay so it does not obstruct critical UI elements in other applications. The Developer is not liable for accidental taps or input conflicts caused by active overlays.</p>
+                </div>
+            </section>
+
+            <!-- Section 5: Local Storage & Sharing -->
+            <section id="local-storage" class="policy-section glass-panel rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 sm:w-1.5 h-full bg-gradient-to-b from-emerald-500 to-teal-500"></div>
+                <h2 class="text-lg sm:text-2xl font-bold text-slate-100 mb-3 sm:mb-4 flex items-center gap-2.5">
+                    <span class="text-emerald-400 text-xs sm:text-sm font-extrabold uppercase tracking-widest bg-emerald-500/10 px-2 py-0.5 sm:py-1 rounded-md border border-emerald-500/20">05</span>
+                    Local Storage &amp; File Custody
+                </h2>
+                <div class="space-y-3 sm:space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
+                    <p>Screenshot Flow operates 100% offline with zero cloud storage. All captured screenshots and guides remain on your device.</p>
+                    <p class="text-xs sm:text-sm">You have exclusive custody over your local files. Uninstalling the App or clearing its storage permanently deletes app-private data, and the Developer cannot recover deleted files.</p>
+                </div>
+            </section>
+
+            <!-- Section 6: Disclaimer of Warranties & Liability -->
+            <section id="liability" class="policy-section glass-panel rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 sm:w-1.5 h-full bg-gradient-to-b from-emerald-500 to-teal-500"></div>
+                <h2 class="text-lg sm:text-2xl font-bold text-slate-100 mb-3 sm:mb-4 flex items-center gap-2.5">
+                    <span class="text-emerald-400 text-xs sm:text-sm font-extrabold uppercase tracking-widest bg-emerald-500/10 px-2 py-0.5 sm:py-1 rounded-md border border-emerald-500/20">06</span>
+                    Disclaimer of Warranties &amp; Limitation of Liability
+                </h2>
+                <div class="space-y-3 sm:space-y-4 text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, SCREENSHOT FLOW IS PROVIDED STRICTLY <strong class="text-slate-100">"AS IS"</strong> AND <strong class="text-slate-100">"AS AVAILABLE"</strong> WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR ERROR-FREE OPERATION.</p>
+                    <p>IN NO EVENT SHALL MADHUSUDAN PAYRA BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM YOUR USE OR INABILITY TO USE THE APPLICATION.</p>
+                </div>
+            </section>
+
+            <!-- Section 7: Governing Law & Jurisdiction -->
+            <section id="disputes" class="policy-section glass-panel rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 sm:w-1.5 h-full bg-gradient-to-b from-emerald-500 to-teal-500"></div>
+                <h2 class="text-lg sm:text-2xl font-bold text-slate-100 mb-3 sm:mb-4 flex items-center gap-2.5">
+                    <span class="text-emerald-400 text-xs sm:text-sm font-extrabold uppercase tracking-widest bg-emerald-500/10 px-2 py-0.5 sm:py-1 rounded-md border border-emerald-500/20">07</span>
+                    Governing Law &amp; Dispute Resolution
+                </h2>
+                <div class="space-y-3 sm:space-y-4 text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    <p>These Terms shall be governed by and construed in accordance with the laws of <strong class="text-slate-100">India</strong>, without regard to conflict of law principles. You agree to submit to the exclusive jurisdiction of the competent courts in India for the resolution of any dispute arising hereunder.</p>
+                    <p><strong>Informal Resolution:</strong> Prior to filing any formal legal claim, you agree to contact the Developer at <code class="bg-slate-800 text-emerald-300 px-1.5 py-0.5 rounded text-xs">m.payra859appsupport@gmail.com</code> to seek a good-faith informal resolution within 30 days.</p>
+                </div>
+            </section>
+
+            <!-- Section 8: Contact -->
+            <section id="contact" class="policy-section glass-panel rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 shadow-xl relative overflow-hidden border-2 border-emerald-500/30">
+                <div class="absolute top-0 left-0 w-1 sm:w-1.5 h-full bg-gradient-to-b from-emerald-500 to-teal-500"></div>
+                <h2 class="text-lg sm:text-2xl font-bold text-slate-100 mb-3 sm:mb-4 flex items-center gap-2.5">
+                    <span class="text-emerald-400 text-xs sm:text-sm font-extrabold uppercase tracking-widest bg-emerald-500/10 px-2 py-0.5 sm:py-1 rounded-md border border-emerald-500/20">08</span>
+                    Contact &amp; Legal Inquiries
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-4">For questions or feedback regarding these Terms, contact:</p>
+
+                <!-- Developer Card -->
+                <div class="glass-card p-4 sm:p-5 rounded-xl sm:rounded-2xl mb-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white font-extrabold text-lg sm:text-xl shrink-0 shadow-lg shadow-emerald-500/20">M</div>
+                        <div>
+                            <p class="text-slate-100 font-bold text-sm sm:text-base">Madhusudan Payra</p>
+                            <p class="text-slate-400 text-xs sm:text-sm">Developer &amp; Author &mdash; Screenshot Flow&trade;</p>
+                            <p class="text-emerald-400 text-xs sm:text-sm mt-0.5">&#128205; India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+                    <a id="contactSupportBtn" href="#" onclick="openSupportEmail(event)" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl sm:rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-semibold text-xs sm:text-base shadow-lg shadow-emerald-500/25 transition-all text-center" aria-label="Send support email">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        <span>Contact Developer</span>
+                    </a>
+                    <button onclick="copyEmail()" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl sm:rounded-2xl bg-slate-900 border border-slate-700 text-slate-300 font-medium hover:bg-slate-800 transition-all text-xs sm:text-sm text-center" aria-label="Copy email address to clipboard">
+                        <span id="copyBtnText">Copy Email Address</span>
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 sm:mt-16 pt-6 sm:pt-8 border-t border-slate-800/80 text-slate-500 text-xs sm:text-sm flex flex-col items-center gap-3">
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-2">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-800/60 border border-slate-700/50 text-[10px] sm:text-xs text-slate-400">
+                    <svg class="w-3 h-3 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    <span>Last Updated: December 2026</span>
+                </div>
+                <a href="privacy-policy.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-800/60 border border-slate-700/50 text-[10px] sm:text-xs text-slate-400 hover:text-emerald-300 hover:border-emerald-500/40 hover:bg-emerald-500/10 transition-all">
+                    <span>Privacy Policy</span>
+                    <svg class="w-2.5 h-2.5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+            </div>
+
+            <p>&copy; 2026 <a href="https://play.google.com/store/apps/details?id=com.m.payra.screenshot.guide.app" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-emerald-400 underline decoration-slate-700 underline-offset-4">Screenshot Flow&trade;</a>. All rights reserved.</p>
+            <p class="text-[11px] sm:text-xs text-slate-500 max-w-md mx-auto">Screenshot Flow&trade; is an independent offline utility developed by Madhusudan Payra.</p>
+            <p class="text-xs sm:text-sm text-slate-400 font-medium flex items-center justify-center gap-1.5 pt-1">
+                <span>&#10084;&#65039;</span> from Madhusudan Payra
+            </p>
+        </footer>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 p-3 rounded-full bg-emerald-600/90 text-white shadow-lg shadow-emerald-500/30 border border-emerald-400/30 opacity-0 translate-y-10 pointer-events-none transition-all duration-300 z-50 hover:bg-emerald-500" aria-label="Scroll to top of the page">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/></svg>
+    </button>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        function openSupportEmail(event) {
+            event.preventDefault();
+
+            const ua = navigator.userAgent;
+            let androidVersion = "Android";
+            let deviceModel = "Android Device";
+
+            if (/Android/i.test(ua)) {
+                const matchVer = ua.match(/Android\s([0-9\.]+)/);
+                if (matchVer) androidVersion = "Android " + matchVer[1];
+                const matchModel = ua.match(/;\s?([^;]+)\sBuild\//);
+                if (matchModel) deviceModel = matchModel[1];
+            }
+
+            const subject = "Terms of Use Inquiry - Screenshot Flow";
+            const body =
+`Hello Madhusudan,
+
+[Describe your legal inquiry or question regarding the Terms of Use here]
+
+----------------------------------------
+SYSTEM DIAGNOSTICS
+Device Model: ${deviceModel}
+Android Version: ${androidVersion}
+App Version: Screenshot Flow v1.0 (com.m.payra.screenshot.guide.app)
+Inquiry Type: [ ] Legal   [ ] Screen Capture   [ ] Other
+----------------------------------------`;
+
+            const mailtoUrl = `mailto:m.payra859appsupport@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            window.location.href = mailtoUrl;
+        }
+
+        async function copyEmail() {
+            const email = "m.payra859appsupport@gmail.com";
+            const btnText = document.getElementById('copyBtnText');
+
+            try {
+                await navigator.clipboard.writeText(email);
+                btnText.innerText = "Copied! \u2713";
+            } catch (err) {
+                const tempInput = document.createElement('input');
+                tempInput.value = email;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand('copy');
+                document.body.removeChild(tempInput);
+                btnText.innerText = "Copied! \u2713";
+            }
+
+            setTimeout(() => {
+                btnText.innerText = "Copy Email Address";
+            }, 3000);
+        }
+
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progressBar').style.width = scrolled + '%';
+
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (winScroll > 300) {
+                scrollTopBtn.classList.remove('opacity-0', 'translate-y-10', 'pointer-events-none');
+                scrollTopBtn.classList.add('opacity-100', 'translate-y-0');
+            } else {
+                scrollTopBtn.classList.add('opacity-0', 'translate-y-10', 'pointer-events-none');
+                scrollTopBtn.classList.remove('opacity-100', 'translate-y-0');
+            }
+        });
+    </script>
+</body>
+</html>
